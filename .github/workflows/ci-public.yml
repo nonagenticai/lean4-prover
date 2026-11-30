@@ -171,7 +171,7 @@ jobs:
       - name: cargo build --release
         run: cargo build --release --locked
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: lean4-prover-binary
           path: target/release/lean4-prover
