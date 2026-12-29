@@ -148,7 +148,7 @@ jobs:
     env:
       # The Dockerfile's rust-build stage pin; the shipped binary is built with the same
       # toolchain rather than whatever `stable` the runner happens to carry.
-      RUSTUP_TOOLCHAIN: "1.100.0"
+      RUSTUP_TOOLCHAIN: "1.101.0"
       CARGO_PROFILE_DEV_DEBUG: "0"
     steps:
       - uses: actions/checkout@v7

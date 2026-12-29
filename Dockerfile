@@ -31,7 +31,7 @@ ARG BASE_REGISTRY=docker.io
 # -----------------------------
 # Stage 1 — the Rust service
 # -----------------------------
-FROM ${BASE_REGISTRY}/library/rust:1.100.0-trixie AS rust-build
+FROM ${BASE_REGISTRY}/library/rust:1.101.0-trixie AS rust-build
 
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
